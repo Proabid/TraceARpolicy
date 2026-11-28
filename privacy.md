@@ -1,6 +1,6 @@
 # TraceAR Privacy Policy
 
-Last updated: 29 October 2026
+Last updated: 28 November 2026
 
 ## Who is responsible
 
@@ -8,8 +8,8 @@ TraceAR is a mixed-reality image tracing application for Meta Quest, published u
 
 ## Data the app processes
 
-- **Images you choose:** TraceAR reads images you explicitly select through the device's file picker and stores imported copies in its local app storage. It uses these images to display tracing references. TraceAR does not upload your images to a developer-operated server.
-- **Local preferences and recent images:** The app stores your measurement-unit preference and references to recently selected images on your device. It also stores which release notes you have seen, when a Pro offer was last displayed, active-use time since that offer, and whether you chose not to receive further automatic Pro reminders. These settings support the interface and limit repeated prompts; they are not uploaded to Toti Studio.
+- **Images you choose:** TraceAR reads images you explicitly select through the device's file picker and stores imported copies in its local app storage. It uses these images to display tracing references. Your images stay on your headset. TraceAR does not upload them to Toti Studio or GameAnalytics.
+- **Local preferences and recent images:** The app stores your measurement-unit preference and references to recently selected images on your device. It also stores which release notes you have seen, when a Pro offer was last displayed, active-use time since that offer, and whether you chose not to receive further automatic Pro reminders. These saved preferences support the interface and limit repeated prompts; the preference records themselves stay on your device. Separate usage events, including active-use duration and offer interactions, are described under Usage analytics.
 - **Headset and controller tracking:** The app uses device-provided positions, orientations and controller inputs during use to place and manipulate images and menus. TraceAR does not maintain a tracking-history database or transmit tracking data to Toti Studio.
 - **Passthrough:** Meta Quest provides the view of your surroundings used for mixed reality. TraceAR does not record or upload passthrough video to Toti Studio.
 ### Surface placement and spatial data
@@ -34,15 +34,23 @@ Meta processes payments. TraceAR does not receive payment-card numbers, card sec
 
 ## Usage analytics
 
-TraceAR does not collect or transmit developer-defined usage events through Meta In-App Analytics. It does not start a custom analytics collector, maintain a custom usage-event history, or send custom session, feature-use or purchase-funnel events.
+Starting with version 1.2.1, TraceAR uses GameAnalytics to understand how the app is used and improve the experience. Earlier public versions without this integration do not send these GameAnalytics events.
 
-Toti Studio may view aggregate store and platform reports provided by Meta, such as installations, usage, performance and Pro sales. Meta produces these reports through its own platform services; this is separate from developer-defined analytics events sent by TraceAR. Meta's processing is governed by its policies.
+- **Usage events:** app sessions and active-use duration; locking an image and entering drawing mode; reaching the Free image-size limit; viewing or dismissing Pro offers; opening or closing the Pro page; starting, cancelling or failing checkout; and verifying or restoring Pro access. Events may include Free/Pro/unknown ownership status and whether an offer was opened from the menu, size limit or a reminder. These are usage signals, not payment receipts.
+- **Technical and session data:** a pseudonymous analytics identifier, session identifiers, timestamps, app/build version, device model/manufacturer, operating system, connection type and app/package information. GameAnalytics receives the network IP address when the app connects and may derive approximate location from it. Our reports include country-level statistics. This is not GPS or room location.
+- **Information we do not send:** imported images or filenames, room imagery or geometry, surface measurements, spatial anchors, headset/controller positions, app-scoped Meta user IDs, email addresses or payment-card details. Your images and room data stay on your headset; TraceAR does not upload them to Toti Studio or GameAnalytics. The underlying Meta device services remain governed by Meta's settings and policies.
 
-TraceAR does not operate a user-account service or developer-hosted image storage, include advertising, or sell personal information. Local Pro-reminder timing and active-use time are used only to limit repeated offers and are not uploaded to Toti Studio.
+Advertising-ID tracking is disabled in our integration. We do not use these analytics for advertising or sell personal information. The identifier is pseudonymous, not a guarantee that all data is anonymous. Analytics is enabled in version 1.2.1; this version does not include an in-app analytics opt-out switch. Contact us with privacy questions or to exercise applicable rights.
+
+Developer-defined Meta In-App Analytics upload remains disabled. Toti Studio may separately view Meta's aggregate store and platform reports, such as installations, usage, performance and Pro sales.
+
+TraceAR does not operate a user-account service or developer-hosted image storage and does not include advertising.
 
 ## Who receives data
 
 Images, spatial-placement information and local preferences are processed on your device. Toti Studio does not have remote access to that app storage. Meta processes account, entitlement and transaction information through its platform services under its own privacy policies. See [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
+
+GameAnalytics processes the analytics described above on our behalf, and Toti Studio can access the resulting reports. Its service providers may process data outside your country. See [GameAnalytics' Privacy Notice, including Information for Players](https://www.gameanalytics.com/trust/privacy-notice) for its role and data-handling information.
 
 If you choose to contact us, we receive the contact details and information you provide so that we can respond. Please do not send payment-card details, passwords or unnecessary personal information. The optional Discord link opens an external service: information you choose to share there is subject to Discord's policies and the visibility of the channel you use.
 
@@ -54,11 +62,13 @@ Imported copies, recent-image references and preferences remain in local app sto
 
 You can delete individual imported copies from My images and clear Recent history inside the app. Deleting an imported copy does not delete the original file outside TraceAR. To remove all of TraceAR's local imported copies and preferences, clear its app data using the device's app-management tools where available, or uninstall the app. Original image files outside TraceAR's app storage are not removed by uninstalling TraceAR; delete those separately through your device's file manager if desired. Check your Meta cloud-backup settings if you also want to remove or prevent restoration of a device backup.
 
+Analytics already transmitted is stored by GameAnalytics under the service's retention and deletion arrangements; it is not confined to local headset storage. Uninstalling TraceAR stops future collection from that installation but does not itself delete analytics already sent.
+
 ### Request deletion
 
 **All users, in every region, may request deletion free of charge by emailing [tracearcontact@gmail.com](mailto:tracearcontact@gmail.com?subject=TraceAR%20data%20deletion) with the subject “TraceAR data deletion”.** Describe the data you want deleted and provide an email address for our response. Do not send passwords, payment-card information or identity documents. We may request only the additional information reasonably necessary to identify relevant records and verify your request.
 
-This process covers personal data under Toti Studio's control, including support correspondence and any account or purchase information you supplied in that correspondence. Where no developer-held record exists for your app-scoped Meta user ID or IAP data, we will explain that and provide the steps for removing local app data and contacting Meta about Meta-controlled records. We will explain any legally required retention and its reason. Requests do not require a Pro purchase or payment.
+This process covers personal data under Toti Studio's control, including analytics processed on our behalf, support correspondence and any account or purchase information you supplied in that correspondence. For analytics requests, we may need the relevant pseudonymous analytics identifier to locate the records; your Meta account ID alone may not identify them. We will explain what is needed and request assistance from GameAnalytics where appropriate. Where no developer-held record exists for your app-scoped Meta user ID or IAP data, we will explain that and provide the steps for removing local app data and contacting Meta about Meta-controlled records. We will explain any legally required retention and its reason. Requests do not require a Pro purchase or payment.
 
  We will explain what information, if any, we hold and handle your request in accordance with applicable law. We cannot remotely erase local headset files or delete Meta's own account and purchase records. For those records, use Meta's privacy controls or contact Meta directly. Removing local app data does not cancel or refund a Meta purchase.
 
