@@ -1,6 +1,6 @@
 # TraceAR Privacy Policy
 
-Last updated: 28 November 2026
+Last updated: 30 November 2026
 
 ## Who is responsible
 
@@ -40,7 +40,7 @@ Starting with version 1.2.1, TraceAR uses GameAnalytics to understand how the ap
 - **Technical and session data:** a pseudonymous analytics identifier, session identifiers, timestamps, app/build version, device model/manufacturer, operating system, connection type and app/package information. GameAnalytics receives the network IP address when the app connects and may derive approximate location from it. Our reports include country-level statistics. This is not GPS or room location.
 - **Information we do not send:** imported images or filenames, room imagery or geometry, surface measurements, spatial anchors, headset/controller positions, app-scoped Meta user IDs, email addresses or payment-card details. Your images and room data stay on your headset; TraceAR does not upload them to Toti Studio or GameAnalytics. The underlying Meta device services remain governed by Meta's settings and policies.
 
-Advertising-ID tracking is disabled in our integration. We do not use these analytics for advertising or sell personal information. The identifier is pseudonymous, not a guarantee that all data is anonymous. Analytics is enabled in version 1.2.1; this version does not include an in-app analytics opt-out switch. Contact us with privacy questions or to exercise applicable rights.
+Advertising-ID tracking is disabled in our integration. We do not use these analytics for advertising or sell personal information. The identifier is pseudonymous, not a guarantee that all data is anonymous. Version 1.2.1 enabled analytics automatically without an in-app choice. In version 1.2.2 and later, usage analytics is optional and based on your consent. The app asks before starting GameAnalytics, including for users updating from 1.2.1. No usage events are collected or queued by the app before you allow analytics. Choose Allow usage statistics or No thanks; declining does not limit Free or Pro features. You can withdraw or grant consent anytime in Settings > Usage statistics. Withdrawal stops future analytics submission and local caching of new events; it does not automatically delete data already received by GameAnalytics. Contact us to request deletion or exercise applicable rights.
 
 Developer-defined Meta In-App Analytics upload remains disabled. Toti Studio may separately view Meta's aggregate store and platform reports, such as installations, usage, performance and Pro sales.
 
@@ -58,7 +58,7 @@ Device-level services, including any backup you enable, are governed by the plat
 
 ## Retention and deletion
 
-Imported copies, recent-image references and preferences remain in local app storage until that data is removed. Transient tracking, spatial-placement measurements and account-check data are used during app operation rather than stored as a history by TraceAR. Saved reminder and release-note preferences remain until app data is cleared. Meta controls retention of its purchase records and SDK-managed caches.
+Imported copies, recent-image references and preferences remain in local app storage until that data is removed. Transient tracking, spatial-placement measurements and account-check data are used during app operation rather than stored as a history by TraceAR. Saved reminder, release-note and analytics-consent preferences remain until app data is cleared. Meta controls retention of its purchase records and SDK-managed caches.
 
 You can delete individual imported copies from My images and clear Recent history inside the app. Deleting an imported copy does not delete the original file outside TraceAR. To remove all of TraceAR's local imported copies and preferences, clear its app data using the device's app-management tools where available, or uninstall the app. Original image files outside TraceAR's app storage are not removed by uninstalling TraceAR; delete those separately through your device's file manager if desired. Check your Meta cloud-backup settings if you also want to remove or prevent restoration of a device backup.
 
