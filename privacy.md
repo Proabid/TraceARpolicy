@@ -1,6 +1,6 @@
 # TraceAR Privacy Policy
 
-Last updated: 17 December 2026
+Last updated: 18 December 2026
 
 ## Who is responsible
 
@@ -21,8 +21,6 @@ Our Hostinger-hosted transfer service temporarily processes your selected image 
 Each temporary image file is deleted and its decryption key discarded as soon as the headset confirms saving it. Closing or cancelling the connection removes remaining copies. Connections expire after ten minutes; periodic cleanup removes expired files, and service restart removes orphan encrypted files. Headset copies remain in My images until you delete them. The selected originals on your other device are not modified or deleted. If a connection is interrupted, temporary copies may remain until cancellation or expiry cleanup.
 
 The service and hosting infrastructure process connection information such as the network IP address to route requests and limit abuse. Pairing secrets, image contents and filenames are not sent to usage analytics. If you have allowed usage statistics in TraceAR, counts of transfer starts, successfully imported images, completed batches and failed imports may be sent to GameAnalytics as feature-use events; these events do not include the image or its filename.
-
-**Optional Google Drive import**, where available, asks you to sign in with Google and choose the files to share. TraceAR requests access to the selected files; it does not receive your Google password. The sign-in service temporarily processes the pairing code, authorization code, short-lived access token and selected file IDs in memory for up to ten minutes or until the session closes. The headset downloads selected images directly from Google. Drive originals are not modified or deleted. Cancel the session to stop importing; copies already saved on your headset remain. You can also remove TraceAR's Google authorization in your Google account permissions. Google handles its sign-in and file services under its own policies.
 
 ### Surface placement and spatial data
 
@@ -60,7 +58,7 @@ TraceAR does not operate a user-account service or permanent developer-hosted im
 
 ## Who receives data
 
-Images imported locally, spatial-placement information and local preferences are processed on your device. Images you choose to send through the browser transfer service are also temporarily processed on our Hostinger-hosted server. Google processes Google sign-in and selected Drive files when you choose that import method. Toti Studio does not have remote access to that app storage. Meta processes account, entitlement and transaction information through its platform services under its own privacy policies. See [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
+Images imported locally, spatial-placement information and local preferences are processed on your device. Images you choose to send through the browser transfer service are also temporarily processed on our Hostinger-hosted server. Toti Studio does not have remote access to that app storage. Meta processes account, entitlement and transaction information through its platform services under its own privacy policies. See [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
 GameAnalytics processes the analytics described above on our behalf, and Toti Studio can access the resulting reports. Its service providers may process data outside your country. See [GameAnalytics' Privacy Notice, including Information for Players](https://www.gameanalytics.com/trust/privacy-notice) for its role and data-handling information.
 
